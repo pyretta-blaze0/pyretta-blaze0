@@ -28,7 +28,7 @@
           </br>
 Eng/Filoㅤㅤ17 yrs old artist </br>
 Whispers are disabled to friends only.</br>
-JJBA fandom dni.
+JJBA fandom dniuid.
                 </br
               </td>
 </table>
