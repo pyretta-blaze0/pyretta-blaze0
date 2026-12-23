@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 </br>
 </br>
 </br>
@@ -11,19 +11,27 @@
 </br>
 </br>
 
-dni fandom. c+h freely</br>
-unless my name says otherwise.
-
-</br>
-</br>
-</br>
-</br>
-
 <a href="https://self-deprecation.atabook.org/?page=1">Sign</a>ㅤㅤㅤㅤㅤ<a href="https://mangomnkeyscomms.carrd.co/#">Comms</a>
 
 </br>
 </br>
 </br>
 </br>
+</div>
+
+ <div align="left">
+<div class="left-table">
+<table>
+  <tr>
+          </br>
+          </br>
+          </br>
+Eng/Filoㅤㅤ17 yrs old artist </br>
+Whispers are disabled to friends only.</br>
+JJBA fandom dni.
+                </br
+              </td>
+</table>
+</div>
  
  
