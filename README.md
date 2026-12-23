@@ -4,37 +4,6 @@
 
 ![](https://komarev.com/ghpvc/?username=th-vm&color=4e2d2d&style=for-the-badge&abbreviated=true)
 
-<p align="center">
-<div align=center">
-
-<p align="center">
-<img align="right" src="https://files.catbox.moe/ecgsm6.webp" alt="image" />
-
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-  
-
-  
-    
-  
-${\textsf{\color{#54342d}danny   16+}}$
- 
-${\textsf{\color{#6e3a34}did + autistic   host}}$
-
-${\textsf{\color{#4e2d2d}transgay   taken}}$
-
-${\textsf{\color{#3a2d2d}iwec always  --  mentally unstable}}$
-
-[新book](https://mrtnn.atabook.org/)
 
  
   
