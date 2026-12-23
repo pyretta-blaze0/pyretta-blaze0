@@ -11,6 +11,13 @@
 </br>
 </br>
 
+dni fandom.
+
+</br>
+</br>
+</br>
+</br>
+
 <a href="https://self-deprecation.atabook.org/?page=1">Sign</a>ㅤㅤㅤㅤㅤ<a href="https://mangomnkeyscomms.carrd.co/#">Comms</a>
 
 </br>
