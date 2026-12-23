@@ -4,7 +4,7 @@
 </br>
 </br>
 
-![](https://komarev.com/ghpvc/?username=th-vm&color=8BC5DD&style=for-the-badge&abbreviated=true&label=ㅤㅤㅤㅤㅤㅤㅤ)
+![](https://komarev.com/ghpvc/?username=th-vm&color=13423A&style=for-the-badge&abbreviated=true&label=ㅤㅤㅤㅤㅤㅤㅤ)
 
 </br>
 </br>
