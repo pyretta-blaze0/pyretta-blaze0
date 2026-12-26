@@ -4,7 +4,7 @@
 </br>
 </br>
 
-![](https://komarev.com/ghpvc/?username=th-vm&color=13423A&style=for-the-badge&abbreviated=true&label=ㅤㅤㅤㅤㅤㅤㅤ)
+![](https://komarev.com/ghpvc/?username=th-vm&color=9DB346&style=for-the-badge&abbreviated=true&label=ㅤㅤㅤㅤRunnersㅤㅤㅤㅤ)
 
 </br>
 </br>
@@ -28,7 +28,7 @@
           </br>
 Eng/Filoㅤㅤ17 yrs old artist </br>
 Whispers are disabled to friends only.</br>
-JJBA fandom dniuid.
+JJBA fandom dniuid/iwc.
                 </br
               </td>
 </table>
